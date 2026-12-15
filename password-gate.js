@@ -1,5 +1,5 @@
 (function () {
-    var PASSWORD_HASH = "ec653e8e8748dbab42c620a11a99458140ebc7c016f2672ff171e44d56298906";
+    var PASSWORD_HASH = "b400a89c83fd5e51dad7b868f954bffb9068ec92e3d862680e00be21dd23172d";
     var STORAGE_KEY = "site-unlocked";
 
     // localStorage can throw (private browsing, locked-down corporate
